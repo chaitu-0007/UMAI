@@ -6,11 +6,13 @@ import About from "./components/About";
 import Contact from "./components/Contact";
 import Error from "./components/Error";
 import RestaunrantMenu from "./components/RestaurantMenu";
-// import Grocery from "./components/Grocery";
 import { createBrowserRouter, RouterProvider, Outlet } from "react-router";
 import { lazy,Suspense } from "react";
 import Shimmer from "./components/Shimmer";
 import UserContext from "./utils/UserContext";
+import { Provider } from "react-redux";
+import appStore from "./utils/appStore";
+import Cart from "./components/Cart";
 
 
 const Grocery = lazy(()=>import("./components/Grocery"));
@@ -34,6 +36,7 @@ const AppLayout = () =>{
         localStorage.setItem("darkmode",isDarkMode);
     },[isDarkMode]);
     return (
+        <Provider store={appStore}>
         <UserContext.Provider value ={{loggedInUser:userName}}>
         <div className={`app ${isDarkMode ? "dark" : ""}`}>
             <Header 
@@ -43,6 +46,7 @@ const AppLayout = () =>{
             <Outlet/>
         </div>
         </UserContext.Provider>
+        </Provider>
     );
 };
 
@@ -70,6 +74,10 @@ const appRouter = createBrowserRouter([
             {
                 path:"/restaurants/:resid",
                 element:<RestaunrantMenu/>,
+            },
+            {
+                path:"/cart",
+                element:<Cart/>,
             },
         ],
         errorElement:<Error/>

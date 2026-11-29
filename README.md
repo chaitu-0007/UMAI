@@ -129,3 +129,13 @@ const Body = () => {
 };
 
 export default Body;
+
+
+
+#redux Toolkit
+ -Install @reduxjs/toolkit and react-redux
+ -build our store 
+ -connect our store to the app 
+ -dispatch(action)
+ -selector
+ 

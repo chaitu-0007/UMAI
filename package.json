@@ -21,10 +21,12 @@
     "parcel": "^2.16.4"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0",
     "@tailwindcss/postcss": "^4.3.3",
     "lucide-react": "^1.54.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "react-redux": "^9.3.1",
     "react-router": "^7.18.4",
     "react-router-dom": "^7.18.4",
     "tailwindcss": "^4.3.3"

@@ -1,6 +1,6 @@
 import { render,screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
-import Contact from "./Contact";
+import Contact from "../Contact";
 
 describe("contact us page testcases",()=>{
     test("testing wheather the conact header is loaded",()=>{

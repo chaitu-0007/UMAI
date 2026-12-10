@@ -1,9 +1,9 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { Provider } from "react-redux";
-import appStore from "../utils/appStore";
-import Header from "./Header";
+import appStore from "../../utils/appStore";
+import Header from "../Header";
 import { BrowserRouter } from "react-router";
-import UserContext from "../utils/UserContext";
+import UserContext from "../../utils/UserContext";
 import "@testing-library/jest-dom";
 
 

@@ -138,4 +138,15 @@ export default Body;
  -connect our store to the app 
  -dispatch(action)
  -selector
- 
+
+
+#testing roadmap
+ -Install React Testing Library
+ -Installed jest 
+ -Installed Babel depenedencies
+ -configure Babel
+ -configure Parcel Config file to disable default babel transpilation 
+ -Jest npm init jest@latest
+ -Install jsdom Library
+ -Install @babel/preset-react - to make jsx work in the test casea
+ -Install @testing-library/jest-dom

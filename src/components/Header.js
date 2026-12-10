@@ -85,7 +85,7 @@ const Header = ({ isDarkMode, setIsDarkMode }) => {
 
                     <li className="px-4 py-2 font-semibold text-[#542900] dark:text-[#E5E7EB] transition-colors duration-300 hover:text-[#7C3AED] dark:hover:text-[#DC2626]">
                     <Link to="/cart" className="flex items-center gap-2">
-                        <ShoppingCart size={18}/>
+                        <ShoppingCart size={18} role="img" aria-label="Shopping cart"/>
                         <span>
                             ({cartItems.length})items
                         </span>
@@ -106,7 +106,7 @@ const Header = ({ isDarkMode, setIsDarkMode }) => {
                         {BtnNameReact}
                     </button>
                      <li className="px-4 py-2 font-semibold text-[#542900] dark:text-[#E5E7EB] transition-colors duration-300 hover:text-[#7C3AED] dark:hover:text-[#DC2626]">
-                        user:{loggedInUser}
+                        {loggedInUser}
                     </li>
                 </ul>
             </div>
